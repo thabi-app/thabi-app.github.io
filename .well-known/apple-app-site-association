@@ -1,0 +1,67 @@
+{
+ "applinks": {
+  "details": [
+   {
+    "appIDs": [
+     "G794YXAN6W.app.thabi.ios"
+    ],
+    "components": [
+     {
+      "/": "/i/*"
+     },
+     {
+      "/": "/today"
+     },
+     {
+      "/": "/plan"
+     },
+     {
+      "/": "/plan/day/*"
+     },
+     {
+      "/": "/session/start"
+     },
+     {
+      "/": "/compete"
+     },
+     {
+      "/": "/compete/*"
+     },
+     {
+      "/": "/thabi"
+     },
+     {
+      "/": "/progress"
+     },
+     {
+      "/": "/profile/*"
+     },
+     {
+      "/": "/challenge/*"
+     },
+     {
+      "/": "/circle/*"
+     },
+     {
+      "/": "/medal/*"
+     },
+     {
+      "/": "/settings"
+     },
+     {
+      "/": "/settings/*"
+     },
+     {
+      "/": "/paywall"
+     },
+     {
+      "/": "/onboarding"
+     },
+     {
+      "/": "/cpp/*"
+     }
+    ]
+   }
+  ]
+ }
+}

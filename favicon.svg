@@ -1,0 +1,19 @@
+<svg width="64" height="64" xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024"><defs>
+      <radialGradient id="sky" cx="58%" cy="30%" r="82%"><stop offset="0" stop-color="#1C3157"/><stop offset=".5" stop-color="#0E1B33"/><stop offset="1" stop-color="#050A14"/></radialGradient>
+      <radialGradient id="sun" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(648 262) scale(470)">
+        <stop offset="0" stop-color="#FFB547" stop-opacity=".55"/><stop offset=".22" stop-color="#F29A2E" stop-opacity=".26"/><stop offset=".6" stop-color="#C8641A" stop-opacity=".07"/><stop offset="1" stop-color="#C8641A" stop-opacity="0"/></radialGradient>
+      <linearGradient id="horn" gradientUnits="userSpaceOnUse" x1="252" y1="-22" x2="218" y2="102">
+        <stop offset="0" stop-color="#FFF2D2"/><stop offset=".3" stop-color="#F8C66C"/><stop offset=".75" stop-color="#E99A36"/><stop offset="1" stop-color="#C8711D"/></linearGradient>
+      <linearGradient id="cream" gradientUnits="userSpaceOnUse" x1="200" y1="60" x2="290" y2="110">
+        <stop offset="0" stop-color="#FFF8EC"/><stop offset="1" stop-color="#EADFCB"/></linearGradient>
+      <linearGradient id="day" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBF6EC"/><stop offset="1" stop-color="#EEE4D0"/></linearGradient>
+      <linearGradient id="palegold" gradientUnits="userSpaceOnUse" x1="200" y1="60" x2="290" y2="110">
+        <stop offset="0" stop-color="#FFF0B8"/><stop offset="1" stop-color="#F2B84B"/></linearGradient>
+      <linearGradient id="gold" x1=".2" y1="0" x2=".8" y2="1"><stop offset="0" stop-color="#FFF0B8"/><stop offset=".55" stop-color="#F2B84B"/><stop offset="1" stop-color="#B8791A"/></linearGradient>
+      <linearGradient id="deephorn" gradientUnits="userSpaceOnUse" x1="252" y1="-22" x2="218" y2="102">
+        <stop offset="0" stop-color="#5A3A0C"/><stop offset="1" stop-color="#0B1524"/></linearGradient>
+      <filter id="lift" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur in="SourceAlpha" stdDeviation="3.2"/>
+        <feOffset dy="2.4"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer>
+        <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+      <filter id="hornglow" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="7"/></filter>
+    </defs><rect width="1024" height="1024" fill="url(#gold)"/><g transform="translate(-520.49 325.73) scale(4.3243)"><g filter="url(#lift)"><path fill="none" stroke="#0B1524" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" d="M198 100L262 100C292 100 292 64 262 64C240 64 226 82 216 100"/><path fill="url(#deephorn)" d="M214.5 102C207.5 66 201.5 32 226 0C232 -10 240 -18 252 -22C243 -12 237 0 233 14C230.5 44 228.5 70 225.5 102Z"/><circle cx="264" cy="47.8" r="5.58" fill="#0B1524"/></g></g></svg>
